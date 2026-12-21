@@ -1,0 +1,12 @@
+pref,job,day_yen,night_add,holiday_hour,with_expenses_yen
+Tokyo,A,20500,0.027,0.145,30300
+Tokyo,B,18700,0.028,0.153,27600
+Tokyo,worker,27000,0.026,0.142,39900
+Kanagawa,A,20200,0.027,0.145,29800
+Kanagawa,B,18700,0.028,0.153,27600
+Kanagawa,worker,26800,0.026,0.142,39600
+Nagano,A,17100,0.027,0.145,25300
+Nagano,B,15300,0.028,0.153,22600
+Nagano,worker,24600,0.026,0.142,36300
+Yamanashi,A,18700,0.027,0.145,27600
+Yamanashi,B,17300,0.028,0.153,25600

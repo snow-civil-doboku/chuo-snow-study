@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#10384a">
+<title>大雪の中央道、冬装備の車なら通せたのか。｜道路と雪の研究ノート</title>
+<meta name="description" content="中央道の八王子側と諏訪側で一律通行止めと装備確認・流入制限を比較。ICの待ち時間を変えて、費用差が逆転する条件を検討できます。第8版の独立試算。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <svg width="40" height="36" viewBox="0 0 46 40" aria-hidden="true">
+        <path fill="#114659" d="M1 31 17 5l8 13 6-9 14 22z"/>
+        <path fill="#fff" d="m11 19 6-10 6 10-6-3zm15 4 5-10 6 10-6-3zM7 34q25-10 14-12 19 2 3 12z"/>
+        <circle cx="34" cy="5" r="3.6" fill="#dc7734"/>
+      </svg>
+      道路と雪の研究ノート
+    </a>
+    <nav aria-label="ページ内の目次">
+      <a href="#facts">規制の経緯</a><a href="#cost">費用比較</a><a href="#queue">待ち列</a><a href="#people">人員配置</a>
+      <a class="navdocs" href="#materials">資料一覧 <span aria-hidden="true">↓</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+   <div class="land" role="img" aria-label="雪山のトンネルから続く中央道と除雪車のイメージ"></div>
+   <div class="wrap hero-inner">
+      <div class="meta"><b>第8版</b><span>2026年12月20日・21日</span></div>
+      <h1 id="title">大雪の中央道、<br>冬装備の車なら<br>通せたのか。</h1>
+      <p>全車を止める場合と、冬装備を確認し、台数を絞って通す場合。<br class="wide">八王子側と諏訪側で、待ち時間と費用を比べました。</p>
+      <div class="links"><a class="solid" href="#cost">条件を変えてみる <span aria-hidden="true">↓</span></a>
+      <a class="clear" href="files/summary.pdf" target="_blank" rel="noopener">概要版を読む <small>PDF</small> <span aria-hidden="true">↗</span></a></div>
+       <div class="credit">ChatGPT 6.3 Astraによる検討の結果</div>
+   </div>
+</section>
+<div class="note"><div class="wrap"><strong>独立試算</strong><p>当日の規制時間を用いた事後評価です。道路管理者の公式見解や現在の道路情報を示すものではありません。</p></div></div>
+<section class="wrap sec" id="facts">
+ <div class="intro"><div><div class="k">01　規制の経緯</div><h2>同じ中央道でも、<br>解除時刻は区間ごとに違う。</h2></div>
+ <div><p>12月20日14時50分ごろ、八王子JCTから小仏トンネルにかけて、雪が積もり始めたとの現地報告がありました。この時刻だけで、予防的通行止めを何時間遅らせられたかは判断できません。</p>
+ <p>地域予報と実際の降り始めにはずれがあります。規制前に車を退避させ、除雪車を配置する時間も必要です。</p></div></div>
+ <figure class="periods"><figcaption>12月20日（日）から21日（月）までの規制実績 <small>日本時間</small></figcaption>
+ <div class="period mainrow"><div><b>八王子JCT 〜 相模湖東IC</b><span>20日 9:00 〜 21日 10:40</span></div><div class="track"><i style="--start:0%;--width:100%"></i></div><strong>25時間40分</strong></div>
+ <div class="period mainrow"><div><b>諏訪南IC 〜 諏訪IC</b><span>20日 10:00 〜 21日 4:00</span></div><div class="track"><i style="--start:3.8961%;--width:70.1299%"></i></div><strong>18時間</strong></div>
+ <div class="period"><div><b>高井戸IC 〜 八王子IC</b><span>20日 9:00 〜 21日 3:15</span></div><div class="track"><i style="--start:0%;--width:71.1039%"></i></div><strong>18時間15分</strong></div>
+ <div class="period"><div><b>並行する国道20号の対象区間</b><span>20日 9:00 〜 21日 5:00</span></div><div class="track"><i style="--start:0%;--width:77.9221%"></i></div><strong>20時間</strong></div>
+ </figure>
+ <p class="caption">比較対象は上の2区間です。国道20号の解除後は、八王子側の迂回等の平均負担が両案で25%下がると仮定しました。出典は<a href="https://www.ktr.mlit.go.jp/kisha/kisha_03983.pdf#page=3" target="_blank" rel="noopener noreferrer">関東地方整備局ほかの終報</a>、<a href="https://www.c-nexco.co.jp/images/important_news/2627/f9ee0ac68cb05fb836f8686fea157e1c.pdf#page=3" target="_blank" rel="noopener noreferrer">長野・山梨の終報</a>および概要版の資料41・42です。</p>
+</section>
+<section class="tint" id="cost"><div class="wrap sec">
+ <div class="k">02　費用の比較</div>
+ <h2>入口で何分待つと、結果が変わるか。</h2>
+ <p class="lead">利用者が失う時間を車種別に金額に換算し、選別に必要な人件費や仮設費を加えます。装備確認や除雪で安全に通せると仮定した試算です。</p>
+ <noscript><p>操作にはJavaScriptが必要です。下の基本結果と報告書PDFはそのまま読めます。</p></noscript>
+ <div class="calc">
+  <div class="controls">
+   <fieldset><legend>比較する区間</legend><div class="tabs">
+    <button type="button" data-z="E" aria-pressed="true">八王子側</button>
+    <button type="button" data-z="W" aria-pressed="false">諏訪側</button>
+   </div></fieldset>
+   <label for="case">通行条件の仮定</label>
+   <select id="case">
+    <option value="base">基本条件で選別</option>
+    <option value="four_gates">本線の確認レーンを倍増</option>
+    <option value="forty_spaces">本線のチェーン装着枠を倍増</option>
+    <option value="winter_high">1月の冬用タイヤ調査値を使用</option>
+    <option value="all_ready">全車が冬用タイヤを装着</option>
+    <option value="book80_05">流入枠の80%を事前配分</option>
+    <option value="book80_error">事前配分で能力低下を見落とす</option>
+    <option value="tiny_loss">延期・迂回等の負担が4分の1</option>
+   </select>
+   <p id="assumption" class="caption">本線は片方向2レーンで確認、チェーン装着は20台分。強雪時の流入枠を450台/時と仮定します。</p>
+   <div class="delayline"><label for="delay">ICでの追加の待ち時間</label><output for="delay" id="delayVal">0分</output></div>
+   <input id="delay" type="range" min="0" max="60" step="1" value="0">
+   <div class="ruler"><span>0分</span><span>30分</span><span>60分</span></div>
+   <button class="reset" id="reset" type="button">↺　基本条件に戻す</button>
+  </div>
+  <div class="result" aria-live="polite" aria-atomic="true">
+   <div id="region">八王子側　25時間40分</div>
+   <h3><span id="winner">選別通行が</span> <b id="saving">8,252.5</b> 万円<span id="ending">安い</span></h3>
+   <div class="moneyBar"><div>一律通行止め <strong id="aCost">30,401.4万円</strong></div><div class="meter"><i id="aBar"></i></div></div>
+   <div class="moneyBar"><div>選別通行 <strong id="bCost">22,149.0万円</strong></div><div class="meter"><i id="bBar" style="width:72.85%"></i></div></div>
+   <div class="stats">
+   <div>損失時間の削減率<b id="timePct">24.00%</b></div><div>追加運営費<b id="op">2,524.8万円</b></div><div>本線の最大列<b id="maxQ">954台</b></div>
+   </div>
+   <p id="limit">費用が並ぶのは、追加の待ち時間が1台平均約25.7分のときです。</p>
+  </div>
+ </div>
+ <p class="caption">追加待ちは、試算済みの本線での待ち時間と重ならない分を、全IC検査希望車に等しく加える仮定です。ICの配置と検査希望台数は基本値に固定し、本線の列には反映しません。実際に予想される待ち時間や安全の限界を表す値ではありません。</p>
+ <details><summary>基本ケースの金額と計算方法を確認する</summary>
+ <div class="detailbody"><div class="scroll"><table><thead><tr><th>比較項目</th><th>八王子側</th><th>諏訪側</th></tr></thead>
+ <tbody><tr><th>一律通行止めの時間損失</th><td>30,401.4万円</td><td>8,466.6万円</td></tr>
+ <tr><th>選別通行の時間損失</th><td>19,624.1万円</td><td>3,232.4万円</td></tr>
+ <tr><th>選別の追加運営費</th><td>2,524.8万円</td><td>1,514.5万円</td></tr>
+ <tr><th>選別通行の合計</th><td>22,149.0万円</td><td>4,746.9万円</td></tr>
+ <tr><th>時間の削減率</th><td>24.00%</td><td>57.24%</td></tr>
+ <tr><th>費用の削減率</th><td>27.15%</td><td>43.93%</td></tr></tbody></table></div>
+ <p>小型車の時間価値は1台1分43.74円、大型車は101.93円。延期・断念・迂回の負担も時間に換算しました。追加の遅れ1分当たりの負担は八王子側で約322万円、諏訪側で約105万円です。費用は丸める前の値で計算します。</p>
+ <p>両区間に同じ車が含まれる可能性があるため、節減額は合計しません。両案に共通する支出は除外しています。</p></div></details>
+</div></section>
+<section class="wrap sec" id="queue">
+ <div class="k">03　待ち列の推移</div><h2>検査レーンを増やせば解消するか。</h2>
+ <p class="lead">八王子側では、確認レーンを倍にしても最大列は954台のままです。チェーンを着ける場所と、除雪しながら本線に入れられる台数にも限りがあるためです。</p>
+ <figure class="queuewrap">
+ <div class="qhead"><figcaption>八王子側の本線で待つ車 <small>基本ケース・片方向</small></figcaption><div class="key"><span>上り</span><span>下り</span></div></div>
+ <svg id="chart" viewBox="0 0 920 255" role="img" aria-label="試算上、上りは20日14時に954台、下りは11時35分に612台が最大。いずれも21日朝には解消"></svg>
+ <div class="qrow"><label for="clock">時刻ごとの試算</label><output id="readout" for="clock">20日 14:00　上り954台　下り352台</output></div>
+ <input id="clock" type="range" min="0" max="308" value="60" step="1" aria-label="5分ごとに時刻を変更">
+ <div class="ruler"><span>20日 9:00</span><span>21日 10:40</span></div>
+ </figure>
+ <p class="caption">5分ごとの計算値。上の費用比較の操作とは独立しています。100台を収容できる仮設待機場を想定すると、上りで場外に最大約854台が並ぶ計算です。一般道の交差点への影響は未評価です。</p>
+</section>
+<section class="tint" id="people"><div class="wrap sec">
+ <div class="k">04　検査の体制</div>
+ <h2>最大20のICで、誰が確認するか。</h2>
+ <p class="lead">本線の4か所に加え、一般道から入れる20ICに26か所を設ける想定です。調布、国立府中、八王子と、談合坂・双葉・諏訪湖の各スマートICでは、方面別に検査します。</p>
+ <div class="staff">
+ <div><small>最大同時配置</small><strong>369 <em>人</em></strong><span>本線56人 ＋ IC313人</span></div>
+ <div><small>うち休憩交代要員</small><strong>65 <em>人</em></strong><span>本線8人 ＋ IC57人</span></div>
+ <div><small>追加運営費の総額</small><strong>4,039.3 <em>万円</em></strong><span>直接労務費・事業主負担経費・仮設費</span></div>
+ </div>
+ <details><summary>全20ICの交通量・配置人数・費用を見る</summary>
+ <div class="detailbody"><p>検査希望は最も混雑する時間帯の推計台数です。費用は規制全期間、同時配置は各ICの最大値。表に本線の検査所は含みません。</p>
+ <div class="scroll" tabindex="0" role="region" aria-label="IC別積算表"><table id="icTable"><thead><tr><th>IC名</th><th>場所数</th><th>検査希望<br>台/時</th><th>最大同時<br>人</th><th>延べ配置<br>人回</th><th>運営費<br>万円</th></tr></thead><tbody></tbody></table></div>
+ <p>各ICで同じ時期の日別・時間別の入口実績はそろいません。一部は出入交通量の半数、接続道路の交通量や隣接本線の差から推計しています。換算は別冊の表23〜26にあります。</p></div></details>
+ <p class="caption">最大人数は20日10時〜17時。18日・19日に予告がありましたが、検定合格者を想定した60人を含むこの人数を短期間に確保できたかは不明です。実際の動員数や契約額を示す数値ではありません。</p>
+</div></section>
+<section class="wrap sec observations" id="conclusion">
+ <div class="k">05　考察と結論</div>
+ <h2>金額の差だけでは決められない。</h2>
+ <p class="lead">基本条件では、追加運営費を含めても選別通行の方が安くなります。ただし、実施には次の条件が関わります。</p>
+ <details open><summary>冬装備で通れる雪か、除雪を継続できるか</summary><div class="detailbody">冬用タイヤや適切なチェーンを使い、除雪で安全を確保できることが比較の前提です。時間降雪量10cm級やホワイトアウトのおそれがある場合、通行止めが妥当と考えます。10cmは危険な状況の一例で、当日の実測や一律の規制基準を指しません。</div></details>
+ <details><summary>予測のずれと月曜早朝の需要</summary><div class="detailbody">予報の限界から、後で見れば余分だった時間が規制に含まれることは避けきれません。月曜0〜5時の大型車には水曜調査の平日値を代用しました。日曜夜の対平日比が5時まで続くと仮定すれば、八王子側の費用差は約8,252万円から約6,002万円に縮みます。</div></details>
+ <details><summary>予約に外れた車が来場したらどうするか</summary><div class="detailbody">予約で到着を分散しても、落選した車を現地で優先すれば、ルールを守る動機が弱まります。予約照合、取消しと再配分、通信障害時の対応、安全な転回が必要です。来場の判断が他人の待ち時間を増やす混雑ゲームとして扱いました。囚人のジレンマの利得関係は確認できていません。</div></details>
+ <aside><b>筆者の立場</b>　大規模な立ち往生の回避を重視し、予告して行う予防的通行止めを支持しています。考察は賛成寄りです。試算した差は利用者の負担と追加運営費の差であり、NEXCO中日本の節減額を示すものではありません。</aside>
+</section>
+<section class="papers" id="materials"><div class="wrap sec">
+ <div class="k">06　資料と再計算</div>
+ <h2>検討の根拠を確かめる。</h2>
+ <p>2026年12月21日作成　／　第8版</p>
+ <div class="downloads">
+ <a href="files/summary.pdf" target="_blank" rel="noopener"><span>PDF　9ページ</span><strong>検討報告書 概要版</strong><small>規制実績・比較条件・結論</small></a>
+ <a href="files/calculations.pdf" target="_blank" rel="noopener"><span>PDF　27ページ</span><strong>別冊計算資料</strong><small>算定式・IC別積算・参考文献68件</small></a>
+ <a href="files/recalculation.zip" download="中央道の大雪時規制_再計算データ.zip"><span>ZIP　約1.5 MB</span><strong>再計算データ</strong><small>Python・入力値・計算済みCSV</small></a>
+ </div>
+ <div class="more"><a href="traffic.html">本線の1,056条件を比較する　→</a><a href="entrances.html">IC別の人員・費用を試算する　→</a></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>道路と雪の研究ノート　／　中央自動車道</span><a href="#top">先頭へ戻る ↑</a></div></footer>
+<script src="assets/study-data.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+model/chuo/** -text
+report/*.md -text
