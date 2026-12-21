@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+model/chuo/results/
+model/chuo/custom.json
+model/*.html
+.DS_Store
+Thumbs.db
