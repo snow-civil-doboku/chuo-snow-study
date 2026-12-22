@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大雪の日、どこで車を止めるか｜道路と雪の研究ノート</title>
+<meta name="description" content="過去25事例から、最初の立ち往生と大規模な滞留に至る過程を分けて検討。予防的通行止めと冬装備の確認・流入制限を、中央道の試算を使って比較します。">
+<meta property="og:title" content="大雪の日、どこで車を止めるか">
+<meta property="og:description" content="立ち往生が広がる仕組みと、中央道の通行規制を考える。過去25事例の記録と中央道の試算から。">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#11384a">
+<style>:root{--ink:#113649;--sub:#45616e;--link:#006d67;--tint:#e7f3f0;--line:#ccdedb;--orange:#ac4c23;--paper:#f2f7f5}
+*{box-sizing:border-box}
+html{scroll-padding-top:1em}
+body{margin:0;font:16px/1.9 "Hiragino Sans","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-break:strict}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.24em}
+a:hover{color:var(--orange)}
+a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid #dc7835;outline-offset:3px}
+.skip{position:absolute;left:-8000px;padding:1em;background:white;z-index:3}.skip:focus{left:5px}
+.width{width:min(1120px,91%);margin-inline:auto}
+.bar,.brand,header nav,.actions,.files .width,footer .width{display:flex;align-items:center;flex-wrap:wrap}
+.bar,footer .width{justify-content:space-between}
+.bar{min-height:74px;padding-block:13px;gap:.5rem}
+.brand{gap:12px;font-size:1.04rem;font-weight:bold;color:var(--ink)}
+header nav{gap:26px;font-size:.9rem;font-weight:bold}
+header a,.actions a,.files a,aside a,.mobile a{color:var(--ink);text-decoration:none}
+.hero{background:var(--paper);overflow:hidden}
+.cover{position:relative}
+.feature{position:relative;z-index:1;width:58%;padding:54px 0 55px}
+.kicker{font-size:.87rem;color:var(--link);font-weight:700;letter-spacing:.05em}
+.kicker span{color:#699c97}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.32;margin:14px 0 19px;letter-spacing:.015em}
+.feature p{font-size:clamp(.96rem,1.45vw,1.1rem);font-weight:600}
+.land{background:linear-gradient(90deg,var(--paper),transparent 28%),url("../assets/road.svg") center right/cover no-repeat;position:absolute;inset:0 min(-4.95vw,calc(560px - 50vw)) 0 46%}
+.actions{gap:12px;margin-top:26px}
+.actions a{padding:10px 20px;line-height:1.65;border:1px solid var(--link);color:var(--link);background:#fff;border-radius:5px;font-weight:bold}
+.actions a:first-child{background:var(--link);color:white}.actions a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.actions small{font-weight:400;padding-left:5px}
+.files{border-block:1px solid var(--line)}
+.files .width{padding-block:17px;gap:0}
+.files a{font-size:.92rem;font-weight:700;color:var(--link);padding:0 26px;border-right:1px solid var(--line)}
+.files a:first-child{padding-left:0}.files a:last-child{border:0;padding-right:0}
+.files a:hover,.files a:focus-visible{text-decoration:underline}
+.files span{font:600 .77rem/1.3 Arial,sans-serif;color:var(--sub);margin-left:.32rem}
+.bodywrap{display:grid;grid-template-columns:225px minmax(0,1fr);gap:clamp(28px,4.2vw,63px);padding-block:56px 75px;align-items:start}
+aside{position:sticky;top:24px;border-left:1px solid var(--line);padding-left:18px;max-height:calc(100vh - 45px);overflow:auto}
+aside strong{font-size:.85rem;color:var(--sub);letter-spacing:.12em}
+aside a,.mobile a{display:block;font-size:.93rem;padding:.42rem 0}
+aside a span,.mobile a span{display:inline-block;color:var(--link);font:700 .83rem/1.6 Arial,sans-serif;width:2.05rem}
+aside a:last-child,.mobile a:last-child{font-weight:bold;color:var(--link)}
+.mobile{display:none}
+article{min-width:0;max-width:830px}
+article section+section{border-top:1px solid var(--line);padding-top:51px;margin-top:51px}
+h2{display:flex;gap:16px;font-size:clamp(1.4rem,2.2vw,1.8rem);line-height:1.55;align-items:baseline;letter-spacing:.01em}
+h2 span{color:#07837a;font:700 .94em/1.2 Arial,sans-serif}
+section>h2+p{font-size:1.075rem;line-height:1.95}
+article p{margin-top:1.03rem;line-height:2.02}
+h3{font-size:1.2rem;line-height:1.58;margin-top:29px;margin-bottom:.45rem;color:var(--link)}
+.note{color:var(--sub);padding-left:14px;border-left:3px solid var(--line);font-size:.88rem;line-height:1.85}
+.scroll{overflow-x:auto;width:100%;margin:1.1rem 0;scrollbar-color:#7c9e9b #ecf4f3}
+table{border-collapse:collapse;width:100%;font-size:.905rem;line-height:1.7}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:#153d4e;color:white;font-size:.865rem;font-weight:600}
+tbody tr:nth-child(even){background:#f4f8f8}
+tbody tr.highlight{background:var(--tint);color:#005e57;font-weight:bold}
+.text{min-width:585px}.text th:first-child{width:21%}.text.t1,.text.t4{min-width:0}.t1 th:first-child{width:25%}.text.t3 th:first-child{width:26%}.t3 tr>*:nth-child(2){width:24%}.t4 td:nth-child(2){font-weight:bold;width:14%;text-align:center}.text.t4 th:first-child{width:27%}.text.t5{min-width:660px}
+.t8,.number{min-width:595px}.number td,.number thead th:not(:first-child){text-align:right;white-space:nowrap}
+.t15 th:first-child,.t17 th:first-child{min-width:185px}
+.t14,.t17{min-width:680px}
+.t17 .highlight td:last-child{color:#9b421e}
+.sources{margin:1.5rem 0 0;font-size:.88rem;border-block:1px solid var(--line);background:#f7faf9;padding:12px 18px}
+summary{cursor:pointer;color:var(--link);font-weight:700}
+.sources ul{list-style:none;margin:14px 0 6px;padding:0}
+.sources li{display:flex;gap:9px;margin-block:10px;line-height:1.85}
+.sources li span{min-width:3.4em;color:var(--sub)}
+.end{margin-top:35px;background:var(--ink);color:white;padding:26px 32px 31px;border-left:5px solid #48bbae}
+.end h3{margin:0;color:#95e1d6;font-size:1.08rem;letter-spacing:.13em}
+.end .rec{line-height:1.6;font-size:1.34rem;margin-top:.4rem}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;background:var(--paper);font-size:.92rem}
+@media(max-width:990px){.bodywrap{display:block;max-width:830px;padding-top:24px}aside{display:none}.mobile{display:block;margin-bottom:34px;border-bottom:1px solid var(--line);padding:3px 0 15px}.mobile nav{margin-top:12px}.feature p{max-width:23em}.feature{padding-block:40px}.land{left:49%}.bar{min-height:65px}}
+@media(max-width:760px){header nav{gap:16px}header nav a:not(:last-child){display:none}.feature{width:100%;padding-top:27px;padding-bottom:12px}.feature p{max-width:32em}.land{position:relative;inset:auto;background:linear-gradient(180deg,var(--paper),transparent 20%),url("../assets/road.svg") center 62%/cover no-repeat;height:clamp(158px,43vw,280px);margin-inline:-5vw}.actions{margin-top:17px}.actions a{font-size:.93rem;padding:10px 15px}.files .width{gap:8px 17px;padding-block:12px}.files a{padding:0;border:0;font-size:.865rem}.files span{margin-left:.15rem}h1{margin:10px 0 12px;font-size:clamp(1.94rem,8.7vw,3rem)}.end{padding:20px 18px}.end .rec{font-size:1.16rem}article section+section{margin-top:36px;padding-top:36px}h2{gap:.62rem;font-size:1.36rem}h3{font-size:1.12rem}article p,section>h2+p{font-size:.99rem;line-height:1.92}.note{font-size:.865rem}.scroll th,.scroll td{padding:9px 10px}.scroll table{font-size:.84rem}thead th{font-size:.825rem}.bodywrap{padding-bottom:36px}.brand{font-size:.94rem;gap:9px}.brand svg{width:32px;height:31px}.bar nav{font-size:.795rem}.sources{padding:10px 13px}.sources li{gap:1px}.sources li span{min-width:3em}.files .width:after{content:"表が画面に収まらない場合は、横にスクロールできます。";font-size:.765rem;color:var(--sub);width:100%}}
+@media(max-width:445px){.bar nav{display:none}.actions{gap:8px}.actions a{padding-inline:12px}.t4 td,.t4 th{padding:7px}.scroll .t1 th:first-child{min-width:5.2em}.kicker{font-size:.81rem}}
+@media print{header,.files,.actions,.land,aside,.mobile,footer,.skip,.sources{display:none}.width,.feature,.bodywrap,article{width:100%;max-width:none;display:block;padding:0}.hero,.end,.end h3{background:white;color:var(--ink)}h1{font-size:23pt}h1 br{display:none}h2,h3{break-after:avoid}.scroll,.text,.number,table,.t14,.t17,.text.t5{width:100%;min-width:0;overflow:visible}table,thead th{font-size:8.5pt}th,td{padding:4pt}.end{break-inside:avoid}.end,section+section{margin-top:16pt;padding-top:10pt}tr{break-inside:avoid}body{font-size:10.5pt}thead th{color:#123849}}
+</style>
+</head><body id="top">
+<a class="skip" href="#s1">本文に移動</a>
+<header><div class="width bar">
+<a class="brand" href="../index.html"><svg width="41" height="36" viewBox="0 0 46 40" aria-hidden="true">
+<path fill="#114659" d="M1 31 17 5l8 13 6-9 14 22z"/>
+<path fill="#fff" d="m11 19 6-10 6 10-6-3zm15 4 5-10 6 10-6-3zM7 34q25-10 14-12 19 2 3 12z"/>
+<circle cx="34" cy="5" r="3.6" fill="#dc7734"/></svg>道路と雪の研究ノート</a>
+<nav aria-label="主な項目"><a href="#s6">中央道の試算</a><a href="#conclusion">結論</a><a href="../index.html">第8版の比較画面へ ↗</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="width cover">
+<div class="feature">
+<div class="kicker">調査報告　<span>／</span>　<time datetime="2026-12-22">2026年12月22日</time></div>
+<h1>大雪の日、<br>どこで車を止めるか</h1>
+<p>立ち往生が広がる仕組みと、中央道の通行規制を考える</p>
+<div class="actions"><a href="#s1">本文を読む　↓</a><a href="summary.pdf">概要版 <small>PDF・2ページ</small></a></div>
+</div>
+<div class="land" role="img" aria-label="雪山の道路を進む除雪車のイラスト"></div>
+</div></div>
+<nav class="files" aria-label="資料を読む"><div class="width">
+<a href="report.pdf">本編 <span>PDF・9ページ</span></a><a href="大雪時の滞留25事例_発生と拡大の経緯.csv" download>25事例の一覧 <span>CSV</span></a>
+<a href="https://github.com/snow-civil-doboku/chuo-snow-study/blob/main/docs/snow-traffic/report.md">本文と参考文献 <span>GitHub ↗</span></a>
+</div></nav>
+<div class="width bodywrap">
+<aside><nav aria-label="目次"><strong>目次</strong><a href="#s1"><span>01</span>名神で起きたこと</a><a href="#s2"><span>02</span>発端車のタイヤ</a><a href="#s3"><span>03</span>滞留が広がる仕組み</a><a href="#s4"><span>04</span>通行止め方針の変化</a><a href="#s5"><span>05</span>物流と運行の判断</a><a href="#s6"><span>06</span>検査と待ち列</a><a href="#s7"><span>07</span>費用と必要人員</a><a href="#s8"><span>08</span>費用が逆転する条件</a><a href="#s9"><span>09</span>選別通行の条件</a><a href="#conclusion"><span>→</span>結論</a></nav></aside>
+<details class="mobile"><summary>目次を開く</summary><nav aria-label="目次"><a href="#s1"><span>01</span>名神で起きたこと</a><a href="#s2"><span>02</span>発端車のタイヤ</a><a href="#s3"><span>03</span>滞留が広がる仕組み</a><a href="#s4"><span>04</span>通行止め方針の変化</a><a href="#s5"><span>05</span>物流と運行の判断</a><a href="#s6"><span>06</span>検査と待ち列</a><a href="#s7"><span>07</span>費用と必要人員</a><a href="#s8"><span>08</span>費用が逆転する条件</a><a href="#s9"><span>09</span>選別通行の条件</a><a href="#conclusion"><span>→</span>結論</a></nav></details>
+<article>
+<section id="s1"><h2><span>01</span>最初に動けなくなった車と、車線を塞いだ車</h2>
+<p>最初のトラックが自力で抜け出したとき、すでに別の2台が車線を塞いでいた。2024年1月の名神高速では、その後も車列の中で動けなくなる車が増え、下りだけで約700台が滞留した。</p>
+<h3>1月24日の名神下り線　最初の停止から約90分の間に起きたこと</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="1月24日の名神下り線　最初の停止から約90分の間に起きたこと"><table class="text t1"><thead><tr>
+<th scope="col">1月24日</th><th scope="col">名神下り</th><th scope="col">状況</th></tr></thead><tbody>
+<tr><th scope="row">9時02分</th><td>1台目が停止</td><td>脇を通過可能</td></tr>
+<tr><th scope="row">9時10分</th><td>2台目を認知</td><td>9時26分に退出</td></tr>
+<tr class="highlight"><th scope="row">9時50分</th><td>3・4台目が停止</td><td>車線を閉塞</td></tr>
+<tr class="highlight"><th scope="row">9時58分</th><td>1台目が退出</td><td>閉塞が続く</td></tr>
+<tr><th scope="row">10時32分</th><td>約700台が滞留</td><td>最長約6.6km</td></tr>
+</tbody></table></div>
+<p class="note">発生時刻は事後の映像確認を含む。最初の大型車を道路会社が認知したのは9時08分。規制の表示は9時30分で、大垣IC本線を警察が物理的に閉鎖したのは10時05分だった。［1,2］</p>
+<p>一方、上り線では、関ケ原IC出口への交通集中に強い降雪と視界不良が重なった。約500台が滞留したが、下りの最初の大型車が上下線の計約1,200台を止めたとみなすことはできない。［1,3］</p>
+<p>区間内に残る車の増減は、進入台数と退出台数の差で決まる。仮に出口が塞がり、毎時900台が10分間流入すれば、150台が新たに残る。これは初動の時間差を考えるための例で、当日の観測値ではない。</p>
+<h3>この報告で分けて考える三つの問い</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="この報告で分けて考える三つの問い"><table class="text t2"><thead><tr>
+<th scope="col">段階</th><th scope="col">確かめること</th><th scope="col">対策と評価の単位</th></tr></thead><tbody>
+<tr><th scope="row">1　発生</th><td>どこで、どの車が、なぜ走れなくなったか。渋滞より先に停止したか。</td><td>冬装備・路面管理。条件をそろえた通過台数当たりの自走不能件数。</td></tr>
+<tr><th scope="row">2　大規模化</th><td>別の車線や出口は使えたか。先頭車を移動するまでに何台が進入したか。</td><td>流入制限・早期規制・牽引。車線閉塞までの時間と滞留の規模。</td></tr>
+<tr><th scope="row">3　社会的損失</th><td>早く止めたとき、遅く止めたとき、誰にどんな損失が生じるか。</td><td>荷主との調整・費用分担。待ち時間、欠便、救援費と人命への危険。</td></tr>
+</tbody></table></div>
+<h3>調査の範囲と立場</h3>
+<p>2010年12月～2026年1月の滞留を路線・方向・地区で25件に分け、2026年12月の中央道を別に検討した。筆者は予告を伴う予防的通行止めを支持し、長時間の閉じ込めを避けることを重視する。過剰な規制による負担も検討する。</p>
+<p class="note">中央道の数値は第8版に記した「ChatGPT 6.3 Astraによる検討の結果」を再整理した。公表資料に基づく独立検討であり、道路管理者の見解や通行案内を示すものではない。［35］</p>
+<details class="sources"><summary>この節の参照資料（4件）</summary><ul>
+<li><span>［1］</span><div><a href="https://www.c-nexco.co.jp/corporate/pressroom/2024_meishin-exp_snow/pdf/2024_meishin-exp_snow01.pdf#page=17">NEXCO中日本「降雪時の対応に関する検討会」第1回、2024年4月25日、名神関ケ原の映像分析、PDF pp.12、15～18</a></div></li>
+<li><span>［2］</span><div><a href="https://www.c-nexco.co.jp/corporate/pressroom/2024_meishin-exp_snow/pdf/2024_meishin-exp_snow01.pdf#page=26">NEXCO中日本「降雪時の対応に関する検討会」第1回、時系列・課題・検討の方向性、1月24日10時05分の項（大垣IC本線の物理的閉鎖）</a></div></li>
+<li><span>［3］</span><div><a href="https://www.c-nexco.co.jp/images/press_conference/229/147777385266a9d1aec566c.pdf#page=1">NEXCO中日本「降雪時の対応に関する検討会 とりまとめ概要」2024年、§2–3</a></div></li>
+<li><span>［35］</span><div><a href="../files/summary.pdf">『大雪時の中央道における通行規制の比較』第8版、2026年12月21日（本研究の既存試算）。概要版 pp.1–2、4–9、別冊 pp.2–5、9–14、17–24。</a>　<a href="../files/calculations.pdf">別冊計算資料</a></div></li>
+</ul></details>
+</section>
+<section id="s2"><h2><span>02</span>最初に動けなくなった車は、何を履いていたか</h2>
+<p>車列の先頭にいた車、最後の通行可能な車線を塞いだ車、待つ間に再発進できなくなった車、前が空くのを待つだけの車を区別する。1台が途中で複数の役割を担うこともある。</p>
+<h3>道路管理者の資料で、先頭・初発の1台まで確認できた3例</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="道路管理者の資料で、先頭・初発の1台まで確認できた3例"><table class="text t3"><thead><tr>
+<th scope="col">発端の記録</th><th scope="col">個車の装備</th><th scope="col">その後の交通への影響</th></tr></thead><tbody>
+<tr><th scope="row">2011年1月　国道8号<br>敦賀トンネル付近</th><td>ノーマルタイヤ<br>チェーン未装着</td><td>大型トレーラーが滑り両方向を閉塞。規制の準備中に迂回車が流入し、除雪車も巻き込まれた。［4］</td></tr>
+<tr><th scope="row">2014年12月<br>東海北陸道</th><td>スタッドレス装着<br>チェーンは不明</td><td>先頭の大型車が約2.5％の上り勾配で走行不能に。会社は低温と路面の悪化も要因に挙げた。［5］</td></tr>
+<tr><th scope="row">2021年12月<br>新名神下り・菰野</th><td>冬用タイヤ未装着<br>チェーンは不明</td><td>2時55分に最初の車が停止。3時05分の規制後、3時53分に同じ地点で別の車も停止。約400台が滞留した。［6］</td></tr>
+</tbody></table></div>
+<p>冬用タイヤを履いていても動けなくなる例がある。一方、冬用装備の不足が初発に関わった例もある。各装備で無事に通った台数が分からないため、3例の内訳から装備別の発生率や検査で防げる割合は推定できない。</p>
+<h3>25件の記録を、タイヤ情報の詳しさで区分する</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="25件の記録を、タイヤ情報の詳しさで区分する"><table class="text t4"><thead><tr>
+<th scope="col">タイヤの情報</th><th scope="col">件数</th><th scope="col">対象</th></tr></thead><tbody>
+<tr><th scope="row">個車の記録あり</th><td>3</td><td>先頭・初発の車のタイヤが分かる</td></tr>
+<tr><th scope="row">車群のみ</th><td>1</td><td>2014年2月の東名。個車との対応は不明</td></tr>
+<tr><th scope="row">個車は未確認</th><td>17</td><td>資料で先頭・初発の車のタイヤが分からない</td></tr>
+<tr><th scope="row">渋滞先行など</th><td>4</td><td>発端を特定の1台に帰せない</td></tr>
+</tbody></table></div>
+<p class="note">車群の1件は2014年2月の東名。国交省の事例集10例に他路線や前後の年の事例を加えた。同じ降雪の上下線を別に数えたものがある。全国調査の標本ではない。チェーンの有無は別の項目として扱った。［12］</p>
+<h3>チェーン未装着からタイヤの種類は分からない</h3>
+<p>2020年の関越道上りは、発端の大型車についてチェーン未装着・タイヤ種別不明と記録されている。2018年の首都高・西新宿JCTでは先頭車のチェーンが切れ、装着した2台目も登れなかった。先頭のタイヤは二次資料に記述があるが、会社の時系列では確認できない。［7,8,38］</p>
+<h3>発端車と自走不能車の集計は、分母が違う</h3>
+<p>2022年度の北陸地方整備局管内の直轄国道では、立ち往生173台中、タイヤが判明した99台のうち92台がスタッドレスだった。別の全国研究では、大規模滞留17件中、発端車種が判明した14件は全て大型車だった。両集計を組み合わせて発端車のタイヤを推定することはできない。［9,10］</p>
+<details class="sources"><summary>この節の参照資料（9件）</summary><ul>
+<li><span>［4］</span><div><a href="https://www.hido.or.jp/14gyousei_backnumber/2011data/1201/1201Heavy_snowfall_kkr.pdf#page=3">福井河川国道事務所『道路行政セミナー』2012年1月、敦賀の交通停滞、pp.3、5</a></div></li>
+<li><span>［5］</span><div><a href="https://www.c-nexco.co.jp/corporate/pressroom/interview/108.html">NEXCO中日本 2014年12月18日社長定例会見、東海北陸道の先頭車に関する質疑応答</a></div></li>
+<li><span>［6］</span><div><a href="https://www.c-nexco.co.jp/images/press_conference/198/98592366561f0977d1a864.pdf#page=1">NEXCO中日本 2022年1月26日定例記者会見資料1、新名神・名神の通行止め状況、pp.1～2</a></div></li>
+<li><span>［7］</span><div><a href="https://www.mlit.go.jp/road/ir/ir-council/toukidourokanri/pdf01/05.pdf#page=10">首都高速道路「首都高速での対応について」2018年2月26日、山手トンネルの立ち往生状況、PDF p.10</a></div></li>
+<li><span>［8］</span><div><a href="https://www.e-nexco.co.jp/cms_assets/emergency/2021/03/31/%E3%80%90%E3%83%8D%E3%82%AF%E3%82%B9%E3%82%B3HP%E7%94%A8%E3%80%91.pdf#page=20">北陸地方整備局・NEXCO東日本ほか「令和2年12月関越自動車道 集中降雪に関する対応検討会」2021年3月31日、付属資料1、PDF p.20</a></div></li>
+<li><span>［9］</span><div><a href="https://www.hrr.mlit.go.jp/road/kiroku/R4.pdf#page=24">国土交通省北陸地方整備局道路部『令和4年度 今冬の記録』p.24、直轄国道の立ち往生車両のタイヤの状況</a></div></li>
+<li><span>［10］</span><div><a href="https://www.jstage.jst.go.jp/article/seppyo/84/6/84_515/_pdf#page=10">村田晴彦・河島克久「雪による車両滞留イベントデータベースの構築とそれを用いた発生特性の分析」『雪氷』84巻6号、2022年、pp.515～527、特に表3（p.524）</a></div></li>
+<li><span>［12］</span><div><a href="https://www.mlit.go.jp/road/ir/ir-council/toukidourokanri/pdf/t02.pdf#page=31">冬期道路交通確保対策検討委員会『大雪時の道路交通確保対策 中間とりまとめ』2021年3月改定、参考①～⑩（冊子pp.29～33）</a></div></li>
+<li><span>［38］</span><div><a href="https://www.tokio-dr.jp/publication/report/riskmanagement/riskmanagement-349.html">東京海上ディーアール「2020年12月・関越道の大雪による立ち往生の概況と運送事業者に求められる対応」西新宿の事例は参考扱い</a></div></li>
+</ul></details>
+</section>
+<section id="s3"><h2><span>03</span>渋滞が次の立ち往生を生むまで</h2>
+<p>一つの車線に支障が出ても、脇を通れれば車は流れる。残る車線の通過能力より進入台数が多く、車列が除雪や退出の経路に及ぶと、初発の車を動かしても解消が難しくなる。</p>
+<h3>二つの経路が、同じ場所で重なり得る</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="二つの経路が、同じ場所で重なり得る"><table class="text t5"><thead><tr>
+<th scope="col">発端</th><th scope="col">初期の状況</th><th scope="col">経過 1</th><th scope="col">経過 2</th><th scope="col">影響</th></tr></thead><tbody>
+<tr><th scope="row">車が先に停止</th><td>登坂で自走不能</td><td>通れる車線が減る</td><td>後続車が停止</td><td>再発進が困難に</td></tr>
+<tr><th scope="row">渋滞が先に発生</th><td>出口や接続路が混雑</td><td>除雪車も停滞</td><td>車間に積雪</td><td>動けない車が増加</td></tr>
+</tbody></table></div>
+<p>圧雪上では停車中のタイヤの荷重や熱、空転でくぼみが深くなると、再発進が難しくなる。坂の途中で停止する回数を減らすことには意味がある。ただし、発進しやすさは駆動輪にかかる荷重にも左右され、動き続けられても下り坂やカーブで滑る危険は残る。［14］</p>
+<h3>国道8号・福井　最初の3台と、後の3台を分ける</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="国道8号・福井　最初の3台と、後の3台を分ける"><table class="text t6"><thead><tr>
+<th scope="col">2018年2月</th><th scope="col">場所</th><th scope="col">近畿地方整備局の経過記録［11］</th></tr></thead><tbody>
+<tr><th scope="row">5日 23時40分</th><td>北陸道</td><td>武生IC～小矢部ICを閉鎖。並行する国道へ交通が転換した。</td></tr>
+<tr><th scope="row">6日 0時18分</th><td>瓜生～丸岡町</td><td>大型車3台が立ち往生。チェーンの有無は不明。0時50分に牽引した。</td></tr>
+<tr><th scope="row">5時52分以降</th><td>熊坂南交差点</td><td>トレーラーが停止。6時06分には別の大型車も停止した。両車ともチェーン未装着。</td></tr>
+<tr><th scope="row">9時20分</th><td>熊坂南</td><td>大型車3台が立ち往生。チェーン未装着で、うち1台が脱輪。22時に牽引した。</td></tr>
+</tbody></table></div>
+<p>最初に記録された3台を牽引した後も、別の場所で車が止まった。国道の規制後も12時間に約40cmの雪が降り、車の間に積もって除雪を阻んだ。最大約1,500台が滞留し、排除に65時間を要した。国会答弁で触れたチェーン未装着を、最初の3台にまで当てはめることはできない。［11,12,37］</p>
+<h3>新名神下り　周辺路線の渋滞が先に届いた</h3>
+<p>2023年1月24日、名神の渋滞が18時頃から草津JCTを介して新名神に波及した。23時頃には車列が動かなくなり、翌0時過ぎに土山SA付近で除雪の継続が困難になった。通行止めは3時50分。新名神の最大渋滞長は約66kmだった。全車が自走不能だった距離を表す数字ではない。［13］</p>
+<p class="note">車線を失う原因は他にもある。2018年の国道7号・蒲萄峠では追い越しを試みた後続車が対向車線で停止した。2026年1月の敦賀では規制開始から約40分後に区間内に残ったトレーラー同士が接触し、両車線を塞いだ。［15,43,44］</p>
+<details class="sources"><summary>この節の参照資料（8件）</summary><ul>
+<li><span>［11］</span><div><a href="https://www.mlit.go.jp/road/ir/ir-council/toukidourokanri/pdf01/06.pdf#page=6">国土交通省近畿地方整備局「国道8号での対応について」2018年2月26日、発生位置と経過、PDF pp.6～7</a></div></li>
+<li><span>［12］</span><div><a href="https://www.mlit.go.jp/road/ir/ir-council/toukidourokanri/pdf/t02.pdf#page=31">冬期道路交通確保対策検討委員会『大雪時の道路交通確保対策 中間とりまとめ』2021年3月改定、参考①～⑩（冊子pp.29～33）</a></div></li>
+<li><span>［13］</span><div><a href="https://release.nikkei.co.jp/attach/649025/01_202302081707.pdf#page=4">NEXCO中日本・西日本 2023年2月8日、新名神大雪時の渋滞による大規模滞留事象、別紙1・3（日経掲載の公表資料）</a></div></li>
+<li><span>［14］</span><div><a href="https://www.jstage.jst.go.jp/article/seppyo/83/5/83_507/_pdf">藤本明宏・河島克久・渡部俊・村田晴彦「大雪時のスタック車両発生メカニズムの解明」『雪氷』83巻5号、2021年、pp.507～522</a></div></li>
+<li><span>［15］</span><div><a href="https://www.kkr.mlit.go.jp/news/top/press/20260126-1kokudou8gouturugassiikityoukihasseiyouin.html">近畿地方整備局「国道8号敦賀市域で長時間滞留が発生した要因などについて」2026年1月26日</a></div></li>
+<li><span>［37］</span><div><a href="https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009919720181130004.htm">衆議院 国土交通委員会 2018年11月30日、石井国土交通大臣の答弁（福井・チェーン規制）</a></div></li>
+<li><span>［43］</span><div><a href="https://www.hrr.mlit.go.jp/library/happyoukai/R2/e/e-02.pdf#page=1">徳橋良幸ほか「国道7号における冬期道路管理の検討」羽越河川国道事務所、第1節</a></div></li>
+<li><span>［44］</span><div><a href="https://www.nhdr.niigata-u.ac.jp/records/pdf/database2022_1.pdf#page=158">新潟大学災害・復興科学研究所『雪による車両滞留イベントデータベース』No.15-32（新潟県村上市、新聞報道を集約）</a></div></li>
+</ul></details>
+</section>
+<section id="s4"><h2><span>04</span>なぜ「どちらかは通す」方針を見直したのか</h2>
+<p>高速道路を止めれば並行国道に迂回する車が増える。国道も混雑しているとき、高速を残そうと判断を延ばせば、両方の道路で除雪に必要な空間を失いかねない。</p>
+<h3>対策が変わった時期と、その理由</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="対策が変わった時期と、その理由"><table class="text t7"><thead><tr>
+<th scope="col">時期</th><th scope="col">課題・検証結果</th><th scope="col">対策とその後の課題</th></tr></thead><tbody>
+<tr><th scope="row">1950年代後半<br>～1981年</th><td>北陸では冬の道路を確保するため、機械除雪を拡充した。［41］</td><td>五六豪雪時も幹線で長距離輸送が続いた。昔は一律に出控えたとは言い切れない。［16］</td></tr>
+<tr><th scope="row">2011～14年</th><td>敦賀などで車が後から流入し、関東甲信でも動けない車が除雪を妨げた。</td><td>早期規制と集中除雪を推進。2014年に緊急車両の通行確保に向けた車両移動の制度を整備した。［17,18］</td></tr>
+<tr><th scope="row">2018年</th><td>個々の道路をできるだけ開ける管理には限界があった。</td><td>道路網全体で滞留と規制時間を抑える方針に転換。交互に閉めて片方を確保する考え方も採られた。［19,21］</td></tr>
+<tr><th scope="row">2020～21年</th><td>関越道で国道17号の混雑を理由に規制を見送り、上りでは最大約1,750台が滞留。［8,12］</td><td>国は規制判断の遅れを教訓に、人命保護と大規模滞留の回避を最優先とした。必要なら並行路も同時に止める。［20,21］</td></tr>
+<tr><th scope="row">2024年以降</th><td>名神の関ケ原で毎時最大14cmの雪。予報を上回り、除雪を続けても路面が急変した。</td><td>関ケ原地区では予測に加え、短時間の降雪の実況を用いる基準を導入。除雪開始と通行止めの判断は目的が異なる。［3,39］</td></tr>
+</tbody></table></div>
+<h3>実績を比べる　名神・新名神などの最大規制時間［22］</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="実績を比べる　名神・新名神などの最大規制時間［22］"><table class="text t8"><thead><tr>
+<th scope="col">時期</th><th scope="col">路線</th><th scope="col">予防的通行止め</th><th scope="col">最大規制時間</th><th scope="col">滞留の状況</th></tr></thead><tbody>
+<tr><th scope="row">2023年1月</th><td>新名神</td><td>未実施</td><td>43時間40分</td><td>約28時間で解消</td></tr>
+<tr><th scope="row">2024年1月</th><td>名神</td><td>未実施</td><td>34時間</td><td>約19時間で解消</td></tr>
+<tr><th scope="row">2026年1月21日</th><td>名神など</td><td>実施</td><td>13時間</td><td>滞留なし</td></tr>
+<tr><th scope="row">2026年1月25日</th><td>名神・新名神など</td><td>実施</td><td>13時間20分</td><td>滞留なし</td></tr>
+</tbody></table></div>
+<p class="note">路線、降雪、交通需要はそろっていない。時間の差を予防的通行止めの効果と断定できない。規制して滞留が起きなかった事例には、規制が有効だった場合と予測が外れた場合の両方があり得る。</p>
+<p>1986～2021年の全国研究で大規模とされた17件のうち13件は2009～10年冬以降で、並行路の規制状況が分かる9件中8件では並行路が先に閉鎖されていた。日本海寒帯気団収束帯（JPCZ）も2010年頃から再び増えたが、雪の地域差、記録の充実、交通量の変化を分離できず、件数が増えた理由を一つに絞れない。［10,23］</p>
+<details class="sources"><summary>この節の参照資料（13件）</summary><ul>
+<li><span>［41］</span><div><a href="https://www.hrr.mlit.go.jp/hokugi/file/snow_center/H250701press.pdf#page=3">北陸地方整備局「雪害対策の変遷」§2-1</a></div></li>
+<li><span>［16］</span><div><a href="https://www.jstage.jst.go.jp/article/safety/20/5/20_243/_pdf#page=6">若林嘉一郎「北陸地方を襲った豪雪」『安全工学』20巻5号、1981、pp.248–249</a></div></li>
+<li><span>［17］</span><div><a href="https://www.mlit.go.jp/report/press/road01_hh_000152.html">国土交通省「降雪時における直轄国道の管理について」2011年2月25日</a></div></li>
+<li><span>［18］</span><div><a href="https://www8.cao.go.jp/koutu/taisaku/h27kou_haku/gaiyo/genkyo/topics/topic06.html">内閣府『平成27年交通安全白書』「大雪に伴う交通対策について」</a></div></li>
+<li><span>［19］</span><div><a href="https://www.mlit.go.jp/report/press/road01_hh_000980.html">国土交通省 冬期道路交通確保対策検討委員会の提言、2018年5月16日</a></div></li>
+<li><span>［8］</span><div><a href="https://www.e-nexco.co.jp/cms_assets/emergency/2021/03/31/%E3%80%90%E3%83%8D%E3%82%AF%E3%82%B9%E3%82%B3HP%E7%94%A8%E3%80%91.pdf#page=20">北陸地方整備局・NEXCO東日本ほか「令和2年12月関越自動車道 集中降雪に関する対応検討会」2021年3月31日、付属資料1、PDF p.20</a></div></li>
+<li><span>［20］</span><div><a href="https://www.mlit.go.jp/report/press/road01_hh_001438.html">国土交通省 大雪時の道路交通確保対策の再提言、2021年3月31日</a></div></li>
+<li><span>［21］</span><div><a href="https://www.mlit.go.jp/road/ir/ir-council/toukidourokanri/pdf/t02.pdf#page=1">冬期道路交通確保対策検討委員会『大雪時の道路交通確保対策 中間とりまとめ』2021年3月改定、Ⅰ～Ⅲ</a></div></li>
+<li><span>［10］</span><div><a href="https://www.jstage.jst.go.jp/article/seppyo/84/6/84_515/_pdf#page=10">村田晴彦・河島克久「雪による車両滞留イベントデータベースの構築とそれを用いた発生特性の分析」『雪氷』84巻6号、2022年、pp.515～527、特に表3（p.524）</a></div></li>
+<li><span>［3］</span><div><a href="https://www.c-nexco.co.jp/images/press_conference/229/147777385266a9d1aec566c.pdf#page=1">NEXCO中日本「降雪時の対応に関する検討会 とりまとめ概要」2024年、§2–3</a></div></li>
+<li><span>［39］</span><div><a href="https://www.kkr.mlit.go.jp/news/top/press/2024/cekddo0000002dig-att/20241216-1meishinshinmeishinsetugaitaiou2.pdf#page=3">近畿地方整備局ほか 名神関ケ原地区における実況降雪基準の設定、2024年12月、別紙1</a></div></li>
+<li><span>［22］</span><div><a href="https://www.kkr.mlit.go.jp/news/top/press/2026/rfodb00000000eo2-att/20261127-2meishinshinnmeishinnnikakawarukoukitekinasetugaitaiouHPyou.pdf#page=5">近畿地方整備局ほか 名神・新名神の雪害対応、2026年11月27日、別紙1～3</a></div></li>
+<li><span>［23］</span><div><a href="https://www.jamstec.go.jp/j/about/press_release/20260423/">気象研究所・海洋研究開発機構「日本海寒帯気団収束帯（JPCZ）の過去約60年間の変化を明らかに」2026年4月23日</a></div></li>
+</ul></details>
+</section>
+<section id="s5"><h2><span>05</span>予告があっても、なぜ出発を見送れないのか</h2>
+<p>日曜朝の便を止めれば、月曜の納品枠を失うかもしれない。荷主、運送会社、納品先が別々に決める取引では、運転者が雪の危険を理解していても、運休時の費用と次の受け入れ先が決まらない。</p>
+<h3>小口化と工場集約で、雪の日の便数は増えたか</h3>
+<p>全国貨物純流動調査（3日間）で、1990年度から2021年度に出荷件数は1,366万件から2,508万件へ増え、1件当たりの重量は2.43tから0.83tに低下した。2010年度の約2,462万件と比べると増加率は約2％にとどまる。複数の荷物を1台に積めるため、これだけでは大雪時のトラックの台数は分からない。［24］</p>
+<p>生産拠点の集約で輸送経路が一つの峠に集中すれば、寸断で影響を受ける納品先は増え得る。一方、混載が進めば便数は減り得る。福井県の記録では2018年2月8日、嶺北の食品スーパー88店中、配送できたのは57店で、配送量も発注量の約2割だった。集約の寄与は未検証である。［25］</p>
+<h3>ゲーム理論で分ける二つの関係</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="ゲーム理論で分ける二つの関係"><table class="text t9"><thead><tr>
+<th scope="col">関係</th><th scope="col">各社が直面する問題</th><th scope="col">調整の方法</th></tr></thead><tbody>
+<tr><th scope="row">道路利用者同士<br>混雑ゲーム</th><td>個々の便は納品を優先しやすい。混雑で増える他車の待ちや除雪の遅れを自社が全て負担するわけではない。</td><td>安全に通せる枠を見積もり、出発地で時間をずらす。渋滞が始まる前に進入を減らす。</td></tr>
+<tr><th scope="row">発荷主・着荷主と<br>運送会社の契約</th><td>発荷主が延期を認めても、着荷主が翌朝の受付を変えなければ、運送会社には出発する誘因が残る。</td><td>再配達の受入枠、保管料、キャンセル料、運休判断の期限を三者で決めておく。</td></tr>
+</tbody></table></div>
+<p class="note">各社にとって相手の行動にかかわらず出発が有利で、全社が出ると全社が延期する場合より双方が損をするなら、2社の単純化では囚人のジレンマが成立する。実際の利得は未測定で、混雑が激しくなれば自社も延期を選び得る。</p>
+<h3>予告を3回の判断に使う　2026年12月の中央道</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="予告を3回の判断に使う　2026年12月の中央道"><table class="text t10"><thead><tr>
+<th scope="col">発表時点</th><th scope="col">公表情報［28–31］</th><th scope="col">この段階でできる対応の例</th></tr></thead><tbody>
+<tr><th scope="row">18日（金）15時</th><td>20日午前に規制の可能性</td><td>対象の便を洗い出し、振替日と週末の連絡先を押さえる。</td></tr>
+<tr><th scope="row">19日（土）12時</th><td>20日午前6時以降の可能性</td><td>早朝便の保留条件と在庫の融通を決め、帰路も確認する。</td></tr>
+<tr><th scope="row">20日（日）7時</th><td>午前9時から規制の見込み</td><td>未出発便を保留。既に走る便には規制区間の手前で安全に待てる場所を確保する。</td></tr>
+</tbody></table></div>
+<p>国交省の物流事業者調査では、自然災害時に発荷主と協議できる体制があるのは67.6％、着荷主とは34.4％だった（244社、複数回答）。雪に限る調査ではないが、納品先との調整を早く始める理由になる。［26,27］</p>
+<details class="sources"><summary>この節の参照資料（8件）</summary><ul>
+<li><span>［24］</span><div><a href="https://www.mlit.go.jp/seisakutokatsu/freight/content/001968253.pdf#page=2">国土交通省「物流の小口・多頻度化の進展」全国貨物純流動調査より、参考資料Ⅱ－1</a></div></li>
+<li><span>［25］</span><div><a href="https://www.pref.fukui.lg.jp/doc/kikitaisaku/disaster_archive_fukui_d/fil/11ooyuki_H30_2.pdf#page=1">福井県『今後の大雪に関する対策【平成30年2月豪雪】』2018年10月、本文pp.1–3、26–27、36</a></div></li>
+<li><span>［26］</span><div><a href="https://www.mlit.go.jp/seisakutokatsu/freight/content/001601832.pdf#page=22">国土交通省「多様な災害に対応した荷主・物流事業者のBCPに関するアンケート調査」物流事業者向け、Q12～14・Q17-1（PDF 22～25、36ページ）</a></div></li>
+<li><span>［27］</span><div><a href="https://www.mlit.go.jp/report/press/jidosha08_hh_005895.html">国土交通省物流・自動車局「物流・自動車局での大雪時の大型車立ち往生防止対策について」荷主対策（3）</a></div></li>
+<li><span>［28］</span><div><a href="https://www.c-nexco.co.jp/images/important_news/2627/0b2fb1ed7911bc109ec631f96ef85d97.pdf#page=3">関東地方整備局ほか「予防的通行止めを行う可能性のある区間一覧表」2026年12月18日15時時点、E20①</a></div></li>
+<li><span>［29］</span><div><a href="https://www.ktr.mlit.go.jp/kisha/kyoku_s_kisha_00612.pdf#page=3">関東地方整備局ほか「大雪の影響による高速道路と国道の予防的通行止めの可能性」第2報、2026年12月19日12時時点</a></div></li>
+<li><span>［30］</span><div><a href="https://www.ktr.mlit.go.jp/kisha/kyoku_s_kisha_00613.pdf#page=3">関東地方整備局ほか「大雪による予防的通行止め開始見込みのお知らせ」第3報、2026年12月20日7時時点</a></div></li>
+<li><span>［31］</span><div><a href="https://www.ktr.mlit.go.jp/kisha/kisha_03983.pdf#page=3">関東地方整備局・NEXCOほか「大雪による予防的通行止めの解除のお知らせ（終報）」2026年12月21日、pp.3–4</a></div></li>
+</ul></details>
+</section>
+<section id="s6"><h2><span>06</span>検査レーンを増やしても列が短くならない理由</h2>
+<p>2026年12月の中央道を例に、全車を止めた場合と、冬装備を確認して流入を絞った場合を比較する。実際に行われたのは予防的通行止めである。選別通行の交通量、待ち時間、費用は第8版の仮定に基づく。</p>
+<h3>規制の実績　2026年12月20～21日［31,35］</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="規制の実績　2026年12月20～21日［31,35］"><table class="number t11"><thead><tr>
+<th scope="col">対象区間・上下線</th><th scope="col">20日（日）開始</th><th scope="col">21日（月）解除</th><th scope="col">規制の長さ</th></tr></thead><tbody>
+<tr><th scope="row">中央道　八王子JCT～相模湖東IC</th><td>9時00分</td><td>10時40分</td><td>25時間40分</td></tr>
+<tr><th scope="row">中央道　諏訪南IC～諏訪IC</th><td>10時00分</td><td>4時00分</td><td>18時間</td></tr>
+<tr><th scope="row">国道20号　南浅川～千木良ほか※</th><td>9時00分</td><td>5時00分</td><td>20時間</td></tr>
+</tbody></table></div>
+<p class="note">※ 国道20号は八王子市南浅川～相模原市緑区千木良、上野原市上野原～甲州市勝沼町勝沼。21日3時15分の解除は高井戸IC～八王子IC。そこで打ち切った18時間15分の値は「暫定の短時間シナリオ」で、以下の全期間の比較には使っていない。</p>
+<p>20日14時50分頃に八王子JCT～小仏トンネル間で雪が積もり始め、21日7時10分頃も降雪の記録がある。二つの記録から区間全体の降り始めや通行の限界時刻は特定できない。強い雪が降る前に車を退避させる時間も要るため、朝9時からの5時間50分のうち、どれだけ長く通せたかは分からない。［35］</p>
+<h3>仮定　誰が検査場所まで来るか</h3>
+<p>2021年度の交通量を基に、日曜は休日、月曜は平日の時間別需要を用いた。小型車の10％、大型車の0％が出控えると仮定した上で、迂回・延期の負担と予想待ち時間を5分ごとに比べて来場を決める。21日5時以降は国道20号の解除により、両案で迂回等の平均負担を25％減らした。［35］</p>
+<p>冬用タイヤの装着率は2025年12月の標本を転用。談合坂SA下りは小型54.6％（71/130台）、大型98.2％（54/55台）。諏訪湖SA上下は小型75.9％（66/87台）、大型92.3％（12/13台）。調査日・方向・立寄り車の偏りがあり、特に諏訪の大型車は標本が少ない。［32］</p>
+<h3>八王子側上り　20日12時台に待ちがなければ何台来るか［35］</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="八王子側上り　20日12時台に待ちがなければ何台来るか［35］"><table class="number t12"><thead><tr>
+<th scope="col">作業</th><th scope="col">必要量（台/時）</th><th scope="col">能力（台/時）</th><th scope="col">必要量÷能力</th></tr></thead><tbody>
+<tr><th scope="row">装備の確認</th><td>1,691</td><td>1,143</td><td>148％</td></tr>
+<tr><th scope="row">チェーン装着</th><td>221</td><td>80</td><td>276％</td></tr>
+<tr><th scope="row">転回</th><td>183</td><td>100</td><td>183％</td></tr>
+<tr><th scope="row">本線への流入</th><td>1,508</td><td>900</td><td>168％</td></tr>
+</tbody></table></div>
+<p class="note">片方向の仮定。確認2系統で1台6.3秒、チェーン装着20台分で15分、転回1系統で36秒。本線の受入枠は降雪時900台/時、強雪時450台/時。現地で装着する車を本線流入にも含めるので4行は足せない。</p>
+<h3>八王子側上りの最大列は、確認2系統でも4系統でも954台</h3>
+<p>装着・転回・本線の受入枠も不足する。場内に100台を置いても854台が外に残る。2車線合計200台/kmなら約4.27kmで、除雪の経路を確保できるかが問題になる。下りの最大は612台、諏訪側の片方向最大は21台だった。いずれも現地で観測した渋滞ではない。</p>
+<details class="sources"><summary>この節の参照資料（4件）</summary><ul>
+<li><span>［30］</span><div><a href="https://www.ktr.mlit.go.jp/kisha/kyoku_s_kisha_00613.pdf#page=3">関東地方整備局ほか「大雪による予防的通行止め開始見込みのお知らせ」第3報、2026年12月20日7時時点</a></div></li>
+<li><span>［31］</span><div><a href="https://www.ktr.mlit.go.jp/kisha/kisha_03983.pdf#page=3">関東地方整備局・NEXCOほか「大雪による予防的通行止めの解除のお知らせ（終報）」2026年12月21日、pp.3–4</a></div></li>
+<li><span>［32］</span><div><a href="https://www.c-nexco.co.jp/corporate/pressroom/news_release/6517.html">NEXCO中日本 東京支社「E1 東名・E20 中央道 冬用タイヤ装着率調査結果」2025年12月22日</a></div></li>
+<li><span>［35］</span><div><a href="../files/summary.pdf">『大雪時の中央道における通行規制の比較』第8版、2026年12月21日（本研究の既存試算）。概要版 pp.1–2、4–9、別冊 pp.2–5、9–14、17–24。</a>　<a href="../files/calculations.pdf">別冊計算資料</a></div></li>
+</ul></details>
+</section>
+<section id="s7"><h2><span>07</span>人員を確保できた場合、選別でどれだけ変わるか</h2>
+<p>一律案では迂回・延期・断念に伴う負担を、選別案ではそれに加えて低速走行、検査、装着、転回、待ち、周辺の一部の遅れ、追加の運営費を見込む。比較の対象は利用者と運営者を合わせた費用の一部である。</p>
+<h3>全期間の基本ケース　金額は万円、損失時間は台時［35］</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="全期間の基本ケース　金額は万円、損失時間は台時［35］"><table class="number t13"><thead><tr>
+<th scope="col">上下線計</th><th scope="col">八王子・一律</th><th scope="col">八王子・選別</th><th scope="col">諏訪・一律</th><th scope="col">諏訪・選別</th></tr></thead><tbody>
+<tr><th scope="row">損失時間（台時）</th><td>84,935.2</td><td>64,553.7</td><td>23,501.1</td><td>10,049.3</td></tr>
+<tr><th scope="row">時間損失額</th><td>30,401.4</td><td>19,624.1</td><td>8,466.6</td><td>3,232.4</td></tr>
+<tr><th scope="row">追加運営費</th><td>0.0</td><td>2,524.8</td><td>0.0</td><td>1,514.5</td></tr>
+<tr class="highlight"><th scope="row">計上額の合計</th><td>30,401.4</td><td>22,149.0</td><td>8,466.6</td><td>4,746.9</td></tr>
+<tr><th scope="row">損失時間削減率</th><td>基準</td><td>24.00％</td><td>基準</td><td>57.24％</td></tr>
+<tr class="highlight"><th scope="row">費用差（一律−選別）</th><td>―</td><td>8,252.5</td><td>―</td><td>3,719.7</td></tr>
+</tbody></table></div>
+<p class="note">台時は1台が1時間失うと1台時。延期・断念などを時間に換算した値を含む。時間価値は小型43.74円、大型101.93円／台・分（2024年価格）。共通費は相殺し、費用差は丸め前に計算。同じ車が両断面を通り得るため合算できない。道路会社の節減額にも当たらない。［34,35］</p>
+<h3>なぜ最大20のICで、同時に313人も要るのか</h3>
+<p>一般道から流入できる20ICのうち6ICを方面別に分けると、検査場所は26か所になる。確認、誘導、休憩交代に各所最低11人で286人。時間当たりの流入量が多い八王子、国立府中、調布に計27人を追加した。八王子は確認5レーンで39人、談合坂スマートは2レーンで22人と見込んだ。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="なぜ最大20のICで、同時に313人も要るのか"><table class="number t14"><thead><tr>
+<th scope="col">配置先</th><th scope="col">検査場所</th><th scope="col">現場担当</th><th scope="col">交代要員</th><th scope="col">同時最大</th><th scope="col">運営費（万円）</th></tr></thead><tbody>
+<tr><th scope="row">IC入口</th><td>26か所</td><td>256人</td><td>57人</td><td>313人</td><td>3,425.8</td></tr>
+<tr><th scope="row">本線の代表地点</th><td>4か所</td><td>48人</td><td>8人</td><td>56人</td><td>613.5</td></tr>
+<tr class="highlight"><th scope="row">合計</th><td>30か所</td><td>304人</td><td>65人</td><td>369人</td><td>4,039.3</td></tr>
+</tbody></table></div>
+<p>2026年3月適用の公共工事設計労務単価で、交通誘導警備員Aを60人、Bを309人と想定した。深夜割増込みの直接労務費1,752.9万円、事業主負担経費786.4万円、仮設費1か所50万円で計1,500万円。両側に配分し、上表の費用に含めた。時間価値との価格年の差は未補正。［33–35］</p>
+<h3>予告で準備できることと、当日の人員確保</h3>
+<p>18日から予告があり、応援を打診する時間はあった。20日10～17時のピークに検定合格者を想定した60人を含む369人を集められたか、各入口に装着・転回用地があるかは確認できない。要員単価から予算を出せても、実施できるとは限らない。［28,29,35］</p>
+<p class="note">入口別の時間帯・車種別実測は同じ時期にそろわず、他年や近隣の交通量で補った。配置は必要人数の試算であり、当日の実績や事業者の見積額ではない。</p>
+<details class="sources"><summary>この節の参照資料（5件）</summary><ul>
+<li><span>［28］</span><div><a href="https://www.c-nexco.co.jp/images/important_news/2627/0b2fb1ed7911bc109ec631f96ef85d97.pdf#page=3">関東地方整備局ほか「予防的通行止めを行う可能性のある区間一覧表」2026年12月18日15時時点、E20①</a></div></li>
+<li><span>［29］</span><div><a href="https://www.ktr.mlit.go.jp/kisha/kyoku_s_kisha_00612.pdf#page=3">関東地方整備局ほか「大雪の影響による高速道路と国道の予防的通行止めの可能性」第2報、2026年12月19日12時時点</a></div></li>
+<li><span>［33］</span><div><a href="https://www.mlit.go.jp/report/press/content/001981942.pdf#page=12">国土交通省「令和8年3月から適用する公共工事設計労務単価」地域別単価・必要経費を含む参考額</a></div></li>
+<li><span>［34］</span><div><a href="https://www.thr.mlit.go.jp/bumon/b00097/k00360/h13jhyouka/071222/shiryou1222/sankou%20.pdf#page=2">国土交通省東北地方整備局「費用便益分析マニュアル」原単位の更新、令和6年価格、参考資料 p.2</a></div></li>
+<li><span>［35］</span><div><a href="../files/summary.pdf">『大雪時の中央道における通行規制の比較』第8版、2026年12月21日（本研究の既存試算）。概要版 pp.1–2、4–9、別冊 pp.2–5、9–14、17–24。</a>　<a href="../files/calculations.pdf">別冊計算資料</a></div></li>
+</ul></details>
+</section>
+<section id="s8"><h2><span>08</span>どの条件で費用の大小が逆転するか</h2>
+<p>月曜の大型車が少なければ一律通行止めの損失は小さくなる。選別案には入口での追加の遅れと、通した車が滞留する危険が残る。需要と未計上の影響を分けて、基本ケースの費用差がどこまで縮むかをみる。</p>
+<h3>需要の誤差　八王子側の月曜0～5時の大型車を置き換える［35］</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="需要の誤差　八王子側の月曜0～5時の大型車を置き換える［35］"><table class="number t15"><thead><tr>
+<th scope="col">需要の仮定（大型車のみ変更）</th><th scope="col">上下計</th><th scope="col">全期間の差・万円</th><th scope="col">損失時間削減率</th></tr></thead><tbody>
+<tr class="highlight"><th scope="row">対象断面の2021年の水曜調査を転用</th><td>3,655台</td><td>8,252.5</td><td>24.00％</td></tr>
+<tr><th scope="row">隣接区間の月曜と木曜の日交通量比を適用</th><td>3,203台</td><td>7,667.3</td><td>23.18％</td></tr>
+<tr><th scope="row">小仏トンネルの2024年11月の金曜を転用</th><td>2,301台</td><td>6,501.2</td><td>21.48％</td></tr>
+<tr><th scope="row">日曜夜と平日夜の比率を翌5時まで維持</th><td>1,915台</td><td>6,001.6</td><td>20.72％</td></tr>
+</tbody></table></div>
+<p>相模湖～上野原の12月の9週平均では、月曜の大型車は木曜より日計で12.4％少ない。差が深夜に集中するかは不明で、曜日・年・車種の数え方も異なる。上の範囲は代替データを選び直した結果で、統計的な信頼区間ではない。月曜0～5時の対象断面の実測値は確認できなかった。</p>
+<h3>未計上の遅れ　本線と別にIC入口で待つ場合［35,36］</h3>
+<p>八王子側では場外の待ち1台時につき周囲の車が小型換算で0.25台時遅れると仮定し、662.1万円を計上した。各ICの追加待ちや一般道の交差点・生活道路への波及は現地の交通に即して計算していない。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="未計上の遅れ　本線と別にIC入口で待つ場合［35,36］"><table class="number t16"><thead><tr>
+<th scope="col">費用差（一律−選別）・万円</th><th scope="col">追加なし</th><th scope="col">追加10分</th><th scope="col">追加20分</th><th scope="col">追加30分</th></tr></thead><tbody>
+<tr><th scope="row">八王子側　約57,113台</th><td>8,252.5</td><td>5,035.9</td><td>1,819.4</td><td>−1,397.2</td></tr>
+<tr><th scope="row">諏訪側　約18,411台</th><td>3,719.7</td><td>2,670.0</td><td>1,620.4</td><td>570.8</td></tr>
+</tbody></table></div>
+<p class="note">入口の検査希望車が等しく1分遅れると八王子側321.655万円、諏訪側104.964万円。需要を固定し、基本の費用差をこれらで割ると逆転は約25.7分と約35.4分。許容できる待ち時間を定める値ではない。</p>
+<h3>大規模化を防ぐことに、いくらの価値があるか</h3>
+<p>自走不能が先に起きる経路の期待損失は、初発の確率、初発後に大規模化する条件付き確率、大規模化した場合の平均追加損失の積で表せる。渋滞が先行する経路や事故も重複しないように分け、案ごとに足す。25件には無事に通れた日の記録がなく、確率は推定できない。</p>
+<h3>仮想例　入口で20分遅れ、選別案の期待損失が2,000万円大きいとき</h3>
+<p>各側を単独でみると、八王子側で約181万円、諏訪側で約380万円、一律案の費用が小さくなる。2,000万円は仮の被害10億円と確率差2ポイントの積。実際には両案の納品遅れによる純損失の差や追加設備費も、既に数えた時間損失と重ならない分だけ加える。［36］</p>
+<details class="sources"><summary>この節の参照資料（3件）</summary><ul>
+<li><span>［34］</span><div><a href="https://www.thr.mlit.go.jp/bumon/b00097/k00360/h13jhyouka/071222/shiryou1222/sankou%20.pdf#page=2">国土交通省東北地方整備局「費用便益分析マニュアル」原単位の更新、令和6年価格、参考資料 p.2</a></div></li>
+<li><span>［35］</span><div><a href="../files/summary.pdf">『大雪時の中央道における通行規制の比較』第8版、2026年12月21日（本研究の既存試算）。概要版 pp.1–2、4–9、別冊 pp.2–5、9–14、17–24。</a>　<a href="../files/calculations.pdf">別冊計算資料</a></div></li>
+<li><span>［36］</span><div>『大雪時の運行判断と費用負担』2026年12月22日、pp.5–8（第8版を使った分岐点の試算）。</div></li>
+</ul></details>
+</section>
+<section id="s9"><h2><span>09</span>選別通行はどんな条件で認められるか</h2>
+<p>検査場所や坂道の手前に車を集めずに済むよう、出発前に通行枠を配る。降雪に応じて枠を減らす手順と、運休した便の扱いをあらかじめ決めておく必要がある。</p>
+<h3>事前に通行枠を配る試算　八王子側、能力の80％を配分［35］</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="事前に通行枠を配る試算　八王子側、能力の80％を配分［35］"><table class="number t17"><thead><tr>
+<th scope="col">通行可能台数の見込み</th><th scope="col">枠外来場率</th><th scope="col">最大列・片側</th><th scope="col">一律−選別・万円</th></tr></thead><tbody>
+<tr><th scope="row">想定どおりに通せる</th><td>5％</td><td>0台</td><td>10,231.3</td></tr>
+<tr><th scope="row">想定どおりだが、予約なしの車が増える</th><td>15％</td><td>442台</td><td>9,319.0</td></tr>
+<tr class="highlight"><th scope="row">強雪時に450台/時から250台/時に低下し、配分を変えない</th><td>5％</td><td>2,417台</td><td>−20,487.6</td></tr>
+<tr><th scope="row">同じ能力の低下を直ちに配分に反映</th><td>5％</td><td>3台</td><td>8,902.6</td></tr>
+</tbody></table></div>
+<p class="note">枠外来場率は枠を得られない希望者のうち現地に来る割合。試算ではその車も列に並べば通れる可能性がある。予約の追加費120万円は仮置きで、システムの開発・運用費を積算した額ではない。</p>
+<h3>誰に枠を配り、誰が費用を引き受けるか　制度設計の提案</h3>
+<p>緊急・救援の通路を先に確保し、一般の枠は納期変更の難しさなどの基準を公表する。同じ優先度で抽選する場合、落選しても行けば通れる運用は、来場を控えた人を不利にし、次回の無断来場を促す。このモラルハザードを抑えるため、空き枠は出発前に再配分し、車両の照合、通信障害時の確認、安全な退避・転回方法まで決めておく。</p>
+<p>荷主と運送会社は、再配達・保管・待機費を誰が負担するかを契約で決める。共通の除雪・救援と、限られた車を通すための追加検査費は分けて見積もる。利用者負担も選択肢だが、支払える額だけで通行順位を決めると、緊急度を反映できない。契約上の支払いを社会全体の損失に二重加算しない。</p>
+<h3>通行枠を取り消す判断</h3>
+<p>時間降雪量10cm級の強い雪やホワイトアウトのおそれがあれば、予約車を含めて流入を止め、退避と除雪を優先する。10cmは危険な状況の例で、全国共通の発令基準ではない。</p>
+<details class="sources"><summary>この節の参照資料（9件）</summary><ul>
+<li><span>［5］</span><div><a href="https://www.c-nexco.co.jp/corporate/pressroom/interview/108.html">NEXCO中日本 2014年12月18日社長定例会見、東海北陸道の先頭車に関する質疑応答</a></div></li>
+<li><span>［8］</span><div><a href="https://www.e-nexco.co.jp/cms_assets/emergency/2021/03/31/%E3%80%90%E3%83%8D%E3%82%AF%E3%82%B9%E3%82%B3HP%E7%94%A8%E3%80%91.pdf#page=20">北陸地方整備局・NEXCO東日本ほか「令和2年12月関越自動車道 集中降雪に関する対応検討会」2021年3月31日、付属資料1、PDF p.20</a></div></li>
+<li><span>［13］</span><div><a href="https://release.nikkei.co.jp/attach/649025/01_202302081707.pdf#page=4">NEXCO中日本・西日本 2023年2月8日、新名神大雪時の渋滞による大規模滞留事象、別紙1・3（日経掲載の公表資料）</a></div></li>
+<li><span>［14］</span><div><a href="https://www.jstage.jst.go.jp/article/seppyo/83/5/83_507/_pdf">藤本明宏・河島克久・渡部俊・村田晴彦「大雪時のスタック車両発生メカニズムの解明」『雪氷』83巻5号、2021年、pp.507～522</a></div></li>
+<li><span>［20］</span><div><a href="https://www.mlit.go.jp/report/press/road01_hh_001438.html">国土交通省 大雪時の道路交通確保対策の再提言、2021年3月31日</a></div></li>
+<li><span>［21］</span><div><a href="https://www.mlit.go.jp/road/ir/ir-council/toukidourokanri/pdf/t02.pdf#page=1">冬期道路交通確保対策検討委員会『大雪時の道路交通確保対策 中間とりまとめ』2021年3月改定、Ⅰ～Ⅲ</a></div></li>
+<li><span>［27］</span><div><a href="https://www.mlit.go.jp/report/press/jidosha08_hh_005895.html">国土交通省物流・自動車局「物流・自動車局での大雪時の大型車立ち往生防止対策について」荷主対策（3）</a></div></li>
+<li><span>［35］</span><div><a href="../files/summary.pdf">『大雪時の中央道における通行規制の比較』第8版、2026年12月21日（本研究の既存試算）。概要版 pp.1–2、4–9、別冊 pp.2–5、9–14、17–24。</a>　<a href="../files/calculations.pdf">別冊計算資料</a></div></li>
+<li><span>［36］</span><div>『大雪時の運行判断と費用負担』2026年12月22日、pp.5–8（第8版を使った分岐点の試算）。</div></li>
+</ul></details>
+<div class="end" id="conclusion"><h3>結論</h3>
+<p class="rec"><strong>大規模滞留のおそれがあるときは、予防的通行止めを基本とする。</strong></p>
+<p>過去約15年の大規模滞留では、規制の判断が遅れ、車列に阻まれて除雪や救援が難しくなった例がある。道路管理者はこうした事例の検証を踏まえ、予防的通行止めを強化してきた。予報には誤差があり、後から見ればまだ通れた時間まで規制することもある。それでも、多数の車が長時間閉じ込められる危険を考えれば、現時点では早めに通行を止める方が妥当だと考える。［8,20,21］</p>
+<p>一方、「冬装備を整えた車まで一律に止めるのは行き過ぎだ」という指摘には一理ある。中央道の試算でも、選別通行で損失時間が減った。ただし、東海北陸道ではスタッドレスタイヤを装着した大型車が緩い上り坂で動けなくなり、新名神では先に生じた渋滞が除雪を妨げた。［5,13,35］</p>
+<p>選別通行を行うなら、冬用タイヤの装着を確認し、必要な区間ではチェーンの装着も求める。その上で、坂道での立ち往生を招く渋滞が起きず、除雪車が必要な頻度で作業できる台数まで流入を絞るべきである。両方の条件を満たせる見通しが立たなければ、車列ができる前に通行を止める。</p></div></section></article></div></main>
+<footer><div class="width"><a href="../index.html">第8版の中央道の試算を見る</a><a href="#top">先頭へ戻る ↑</a></div></footer>
+</body></html>
